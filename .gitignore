@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+credentials.json
+application_default_credentials.json
+service_account*.json
+
+# Cache
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Generated files
+*.csv
+*.log
